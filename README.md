@@ -15,6 +15,7 @@ The thesis estimates a dynamic two-equation system for the net interest margin (
 | `weak_iv_stata_check.do` | Stata check of the Anderson–Rubin sets (weakiv), of Panel B of Table 4.6 and of the leave-one-bank-out estimates | Table 4.6; Table D1 |
 | `liml_check_dec2026.do` | 2SLS and LIML estimates of the NPL equation; 3SLS and 2SLS estimates of the system; first stage of the NIM equation with and without NCB | Table 4.8; Table D4; section 4.3.3 |
 | `revision_checks_dec2026.do` | Regime effects at the mean of NPL(t−1); sensitivity of the NPL equation to the exclusion of NIM(t−1) (Conley, Hansen and Rossi, 2012); system without NCB; bank means recomputed on each sample; initial conditions (Wooldridge, 2005) | Tables 4.7, 4.9, 4.10, D2, D3; section 4.3.4 |
+| `nhan_xet_GS_14-12.do` | Autocorrelation of the residuals of the main 3SLS system; NPL equation with NIM(t−2) as an excluded variable and C test of NIM(t−1); COVID and GDP growth in the NIM equation (combined effect of 2020–2021); persistence of the NPL ratio by group of years, with and without NPL(t−1) × FORB(t−1) | Section 4.3.4; Tables D5–D6 |
 
 ## Order of execution
 
